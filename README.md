@@ -18,6 +18,7 @@ The following technologies were used in the development this program:
 - Actuator;
 
  The payment function is implemented in the AccountManager microservice (It is launched simultaneously with this service).
+——-
 
 For run this app:
 - start postgres in your system or by command:
